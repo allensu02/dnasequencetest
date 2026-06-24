@@ -1,3 +1,16 @@
+# DNA Sequence Screening Exercise — MATS Application
+
+This repository contains my submission for the MATS AI Safety Fellowship biosecurity DNA screening exercise.
+
+**Main submission file:** [PART2.md](PART2.md)
+
+**Other files:**
+- [screen.py](screen.py) — the Python script
+- [results.md](results.md) — full captured output + raw details
+- [README.md](README.md) — this page
+
+---
+
 # DNA Sequence Screening Exercise (Part 2)
 
 A minimal, self-contained demo script for investigating a mystery DNA sequence
@@ -79,3 +92,11 @@ git push -u origin main
 - This is a quick demo, not a production screening pipeline.
 - Focus on the process and the limitation of pure nucleotide screening.
 - The script deliberately does **not** render a final yes/no flag decision.
+
+---
+
+## For Reviewers
+
+If you are reviewing this for the MATS application, please start with **[PART2.md](PART2.md)**.
+
+The full script is in `screen.py`. Raw terminal output from the run is in `results.md`.

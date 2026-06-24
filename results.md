@@ -2,20 +2,11 @@
 
 ## Command run
 
-The user ran Option 2 (recommended repeatable method):
-
 ```bash
-cd "/Users/allen/Documents/Projects/gary mats application"
-
-# Create .env (done once, already gitignored)
-cat > .env << 'EOF'
-NCBI_EMAIL=your.real.email@example.com
-NCBI_API_KEY=your_actual_key
-EOF
-
-# Run using the .env file
 env $(cat .env | xargs) .venv/bin/python screen.py
 ```
+
+(The .env file contained `NCBI_EMAIL` and `NCBI_API_KEY` — not shared.)
 
 ## Captured terminal output
 
